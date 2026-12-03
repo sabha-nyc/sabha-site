@@ -558,16 +558,32 @@ a { color: var(--ink); }
 
 /* ─────────────────────────────────────────────── /video */
 
-.film-wrap {
-     position: relative;
+/* Full-screen: the page is just the video, edge to edge. */
+.film-page {
+     position: fixed;
+     inset: 0;
+     background: #000;
+     overflow: hidden;
+}
+
+.film-box,
+.film {
+     position: absolute;
+     inset: 0;
+     width: 100%;
+     height: 100%;
 }
 
 .film {
      display: block;
-     width: 100%;
-     aspect-ratio: 9 / 16;
-     background: var(--field-bg);
      object-fit: cover;
+     background: #000;
+}
+
+/* On a wide screen a portrait video can't fill it without heavy cropping,
+   so show it full height, centred, on black. */
+@media (min-aspect-ratio: 3/4) {
+     .film { object-fit: contain; }
 }
 
 /* Logo laid over the centre of the video, same size, pure white. */
