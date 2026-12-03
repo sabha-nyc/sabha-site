@@ -558,11 +558,27 @@ a { color: var(--ink); }
 
 /* ─────────────────────────────────────────────── /video */
 
+.film-wrap {
+     position: relative;
+}
+
 .film {
      display: block;
      width: 100%;
      aspect-ratio: 9 / 16;
-     margin-top: 30px;
      background: var(--field-bg);
      object-fit: cover;
+}
+
+/* Logo laid over the centre of the video, same size, pure white. */
+.film-logo {
+     position: absolute;
+     inset: 0;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     pointer-events: none;
+}
+.film-logo .logo {
+     filter: brightness(0) invert(1);
 }
