@@ -555,3 +555,14 @@ a { color: var(--ink); }
      object-fit: cover;
      background: var(--field-bg);
 }
+
+/* ─────────────────────────────────────────────── /video */
+
+.film {
+     display: block;
+     width: 100%;
+     aspect-ratio: 9 / 16;
+     margin-top: 30px;
+     background: var(--field-bg);
+     object-fit: cover;
+}
